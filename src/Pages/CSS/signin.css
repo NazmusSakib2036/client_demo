@@ -1,0 +1,94 @@
+/* src/components/AuthPage/AuthPage.css */
+
+.auth_page {
+  width: 100%;
+  min-height: 100vh;
+  background: #fce3fe;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.auth_container {
+  width: 100%;
+  max-width: 580px;
+  background: white;
+  padding: 40px 60px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.auth_container h1 {
+  margin: 0 0 20px;
+  text-align: center;
+  font-size: 2.5rem;
+  color: #333;
+}
+
+.auth_fields {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.auth_fields input {
+  height: 60px;
+  width: 100%;
+  padding: 0 20px;
+  border: 1px solid #c9c9c9;
+  outline: none;
+  color: #5c5c5c;
+  font-size: 1rem;
+  border-radius: 5px;
+}
+
+.auth_container button {
+  width: 100%;
+  height: 60px;
+  color: white;
+  background: #ff4141;
+  border: none;
+  font-size: 1.5rem;
+  font-weight: 500;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background 0.3s ease;
+}
+
+.auth_container button:hover {
+  background: #e63946;
+}
+
+.auth_toggle {
+  margin-top: 20px;
+  color: #5c5c5c;
+  font-size: 1rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+.auth_toggle span {
+  color: #ff4141;
+  font-weight: 600;
+  cursor: pointer;
+  margin-left: 5px;
+}
+
+.auth_agree {
+  display: flex;
+  align-items: center;
+  margin-top: 25px;
+  gap: 15px;
+  color: #5c5c5c;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.auth_agree input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}

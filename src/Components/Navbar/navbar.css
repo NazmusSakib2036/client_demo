@@ -1,0 +1,179 @@
+/* General Navbar Styles */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 100px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  position: relative;
+  z-index: 10;
+}
+
+.nav-logo a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+
+.nav-logo img {
+  height: 40px;
+}
+
+.nav-logo p {
+  color: #1a1a1a;
+  font-size: 26px;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* Main Menu Styles */
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  list-style: none;
+  font-size: 17px;
+  font-weight: 500;
+  color: #555;
+}
+
+.nav-menu li a {
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.3s ease;
+}
+
+.nav-menu li a:hover {
+  color: #ff4141;
+}
+
+.nav-menu hr {
+  width: 100%;
+  height: 3px;
+  border: none;
+  background-color: #ff4141;
+  border-radius: 1.5px;
+  margin-top: 5px;
+  visibility: hidden;
+  transition: all 0.3s ease;
+}
+
+.nav-menu li:hover hr {
+  visibility: visible;
+}
+
+/* Login and Cart Section */
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-icon {
+  font-size: 35px; /* Use font-size to control the icon size */
+  color: #333;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.nav-icon:hover {
+  transform: scale(1.05);
+}
+
+.nav-cart-count {
+  position: absolute;
+  top: 8px;
+  right: 100px; /* Adjust this value based on your layout */
+  background-color: #ff4141;
+  color: #fff;
+  font-size: 12px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Hamburger/Toggle Icon */
+.nav-toggle {
+  display: none; /* Hide by default on desktop */
+  font-size: 30px;
+  cursor: pointer;
+  transition: transform 0.5s ease;
+}
+
+/* --- Mobile Responsiveness --- */
+@media (max-width: 1280px) {
+  .navbar {
+    padding: 15px 50px;
+  }
+
+  .nav-cart-count {
+    right: 50px;
+  }
+}
+
+@media (max-width: 800px) {
+  .navbar {
+    padding: 12px 20px;
+  }
+
+  /* Hide desktop actions on mobile */
+  .nav-actions {
+    display: none;
+  }
+
+  .nav-menu {
+    display: none;
+    flex-direction: column;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: #fff;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    font-size: 1.5rem;
+    z-index: 5;
+    text-align: center;
+  }
+
+  .nav-menu-visible {
+    display: flex;
+  }
+
+  .nav-menu li hr {
+    display: none;
+  }
+
+  .nav-toggle {
+    display: block; /* Show on mobile */
+    z-index: 15;
+  }
+
+  /* Style for Login/Cart links inside the mobile menu */
+  .nav-mobile-actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    position: relative;
+    padding-top: 20px;
+  }
+
+  .nav-mobile-actions .nav-icon {
+    font-size: 30px;
+  }
+  
+  /* Adjust cart count positioning for mobile menu */
+  .nav-mobile-actions .nav-cart-count {
+    position: absolute;
+    top: 15px; /* Adjust as needed */
+    right: 5px; /* Adjust as needed */
+  }
+}
